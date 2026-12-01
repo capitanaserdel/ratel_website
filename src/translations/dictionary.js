@@ -403,6 +403,7 @@ export const dictionary = {
     'Pay with OPay': 'Pay with OPay',
     'Paid successfully in the OPay cashier tab?': 'Paid successfully in the OPay cashier tab?',
     '✓ I have completed the OPay payment': '✓ I have completed the OPay payment',
+    'Make sure the number is correct before proceeding with payment': 'Make sure the number is correct before proceeding with payment',
 
     // Buy Airtime
     'Recharge Confirmed!': 'Recharge Confirmed!',
@@ -861,6 +862,7 @@ export const dictionary = {
     'Pay with OPay': 'Biya da OPay',
     'Paid successfully in the OPay cashier tab?': 'Kun biya cikin nasara a shafin OPay?',
     '✓ I have completed the OPay payment': '✓ Na kammala biyan kuɗi na OPay',
+    'Make sure the number is correct before proceeding with payment': 'Tabbatar lambar tana daidai kafin ci gaba da biyan kuɗi',
 
     // Buy Airtime
     'Recharge Confirmed!': 'An Tabbatar da Cika Kati!',

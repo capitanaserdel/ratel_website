@@ -928,7 +928,7 @@ export default function BuyAirtime() {
             </div>
             <p style={{ fontSize: '12px', color: '#f59e0b', textAlign: 'center', marginBottom: '16px', fontWeight: '600' }}>
               <i className="bi bi-exclamation-triangle-fill" style={{ marginRight: '4px' }} />
-              {t('Wrong number? Close this and correct it before paying.')}
+              {t('Make sure the number is correct before proceeding with payment')}
             </p>
 
             <div style={{ background: 'var(--bg-main)', padding: '16px 20px', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border-color)', marginBottom: '24px' }}>
