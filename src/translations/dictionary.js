@@ -53,7 +53,7 @@ export const dictionary = {
     'Checking...': 'Checking...',
     
     // Hero Slider
-    'Register Now Btn': 'Register Now',
+    'Register Now Btn': 'Register Ratel Phone',
     'Register Fibre Btn': 'Register Fibre',
     'Buy Airtime Btn': 'Buy Airtime',
     'Watch Video': 'Watch Video',
