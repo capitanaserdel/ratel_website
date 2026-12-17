@@ -293,6 +293,10 @@ export default function Home() {
                 <i className="bi bi-person-plus-fill"></i>
                 {t('Register Now Btn')}
               </Link>
+              <Link href="/reg-options/fiber" id="hero-fibre-btn" className={`${styles.heroFibreBtn} ${styles.heroBtnPulseAmber}`}>
+                <i className="bi bi-router-fill"></i>
+                {t('Register Fibre Btn')}
+              </Link>
               <Link href="/airtime" id="hero-airtime-btn" className={`${styles.heroAirtimeBtn} ${styles.heroBtnPulseGreen}`}>
                 <i className="bi bi-wallet2"></i>
                 {t('Buy Airtime Btn')}

@@ -262,9 +262,9 @@
 .heroBtnPulseBlue {
   animation: glow-pulse-blue 2.5s infinite ease-in-out !important;
   font-size: 16px !important;
-  padding: 0 36px !important;
+  padding: 0 28px !important;
   letter-spacing: 0.01em;
-  min-width: 240px;
+  min-width: 170px;
   height: 60px !important;
   display: inline-flex !important;
   align-items: center;
@@ -277,9 +277,9 @@
   border-color: rgba(16, 185, 129, 0.6) !important;
   color: #2effc0 !important;
   font-size: 16px !important;
-  padding: 0 34px !important;
+  padding: 0 26px !important;
   letter-spacing: 0.01em;
-  min-width: 240px;
+  min-width: 170px;
   height: 60px !important;
   display: inline-flex !important;
   align-items: center;
@@ -290,6 +290,53 @@
   background: #10b981 !important;
   color: white !important;
   border-color: #10b981 !important;
+}
+
+.heroFibreBtn {
+  background: rgba(245, 158, 11, 0.12);
+  color: #fbbf24 !important;
+  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  font-family: var(--font-title);
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.heroFibreBtn:hover {
+  background: #f59e0b;
+  color: white !important;
+  border-color: #f59e0b;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.4);
+}
+
+@keyframes glow-pulse-amber {
+  0%, 100% { box-shadow: 0 0 10px rgba(245, 158, 11, 0.2), 0 4px 18px rgba(245, 158, 11, 0.25); }
+  50%       { box-shadow: 0 0 25px rgba(245, 158, 11, 0.55), 0 4px 18px rgba(245, 158, 11, 0.25); }
+}
+
+.heroBtnPulseAmber {
+  animation: glow-pulse-amber 2.5s infinite ease-in-out !important;
+  font-size: 16px !important;
+  padding: 0 26px !important;
+  letter-spacing: 0.01em;
+  min-width: 170px;
+  height: 60px !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroBtnPulseAmber:hover {
+  background: #f59e0b !important;
+  color: white !important;
+  border-color: #f59e0b !important;
 }
 
 /* Bottom row: Watch Video + slide dots */
@@ -3517,6 +3564,7 @@
   }
 
   .heroRegisterBtn,
+  .heroFibreBtn,
   .heroAirtimeBtn,
   .btnWatch {
     width: 100%;

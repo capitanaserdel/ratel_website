@@ -54,6 +54,7 @@ export const dictionary = {
     
     // Hero Slider
     'Register Now Btn': 'Register Now',
+    'Register Fibre Btn': 'Register Fibre',
     'Buy Airtime Btn': 'Buy Airtime',
     'Watch Video': 'Watch Video',
     'Mandatory National Identification Number (NIN)': 'Mandatory National Identification Number (NIN)',

@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "*",
+        "files": [
+          "ratelplus_company_qr_package/index.html"
+        ],
+        "createdAt": "2026-12-17T13:54:13.926Z",
+        "reason": "intentional: Arial/Helvetica system font on QR-code utility page — zero download, instant render on any device at an event scan; not a brand showcase"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/app/page.module.css"
+        ],
+        "createdAt": "2026-12-17T13:55:41.892Z",
+        "reason": "pre-existing intentional design: gradient text on hero headings and stat numerals uses site CSS custom properties (var(--primary), var(--text-main)) — part of the established dark telecom landing page design system"
+      }
+    ]
+  }
+}
