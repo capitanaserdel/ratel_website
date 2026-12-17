@@ -225,9 +225,9 @@
 }
 
 .heroAirtimeBtn {
-  background: rgba(16, 185, 129, 0.12);
-  color: #34d399 !important;
-  border: 1.5px solid rgba(16, 185, 129, 0.35);
+  background: rgba(24, 73, 201, 0.10);
+  color: #93b4ff !important;
+  border: 1.5px solid rgba(24, 73, 201, 0.30);
   font-family: var(--font-title);
   font-weight: 700;
   padding: 14px 30px;
@@ -241,11 +241,11 @@
 }
 
 .heroAirtimeBtn:hover {
-  background: #10b981;
-  color: white !important;
-  border-color: #10b981;
+  background: rgba(24, 73, 201, 0.22);
+  color: #c0d4ff !important;
+  border-color: rgba(24, 73, 201, 0.6);
   transform: translateY(-3px);
-  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.4);
+  box-shadow: 0 8px 24px rgba(24, 73, 201, 0.35);
 }
 
 @keyframes glow-pulse-blue {
@@ -256,6 +256,11 @@
 @keyframes glow-pulse-green {
   0%, 100% { box-shadow: 0 0 10px rgba(16, 185, 129, 0.2), 0 4px 18px rgba(16, 185, 129, 0.3); }
   50%       { box-shadow: 0 0 25px rgba(16, 185, 129, 0.6), 0 4px 18px rgba(16, 185, 129, 0.3); }
+}
+
+@keyframes glow-pulse-glass-blue {
+  0%, 100% { box-shadow: 0 0 8px rgba(24, 73, 201, 0.10), 0 4px 14px rgba(24, 73, 201, 0.12); }
+  50%       { box-shadow: 0 0 20px rgba(24, 73, 201, 0.30), 0 4px 14px rgba(24, 73, 201, 0.18); }
 }
 
 /* Extra pulsing glow helpers applied alongside base button classes */
@@ -272,10 +277,10 @@
 }
 
 .heroBtnPulseGreen {
-  animation: glow-pulse-green 2.5s infinite ease-in-out !important;
-  background: rgba(16, 185, 129, 0.22) !important;
-  border-color: rgba(16, 185, 129, 0.6) !important;
-  color: #2effc0 !important;
+  animation: glow-pulse-glass-blue 2.5s infinite ease-in-out !important;
+  background: rgba(24, 73, 201, 0.10) !important;
+  border-color: rgba(24, 73, 201, 0.30) !important;
+  color: #93b4ff !important;
   font-size: 16px !important;
   padding: 0 26px !important;
   letter-spacing: 0.01em;
@@ -287,15 +292,15 @@
 }
 
 .heroBtnPulseGreen:hover {
-  background: #10b981 !important;
-  color: white !important;
-  border-color: #10b981 !important;
+  background: rgba(24, 73, 201, 0.22) !important;
+  color: #c0d4ff !important;
+  border-color: rgba(24, 73, 201, 0.6) !important;
 }
 
 .heroFibreBtn {
-  background: rgba(245, 158, 11, 0.12);
-  color: #fbbf24 !important;
-  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  background: transparent;
+  color: #7aa7ff !important;
+  border: 2px solid rgba(24, 73, 201, 0.70);
   font-family: var(--font-title);
   font-weight: 700;
   padding: 14px 28px;
@@ -309,20 +314,20 @@
 }
 
 .heroFibreBtn:hover {
-  background: #f59e0b;
+  background: var(--primary);
   color: white !important;
-  border-color: #f59e0b;
+  border-color: var(--primary);
   transform: translateY(-3px);
-  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.4);
+  box-shadow: 0 8px 24px rgba(24, 73, 201, 0.5);
 }
 
-@keyframes glow-pulse-amber {
-  0%, 100% { box-shadow: 0 0 10px rgba(245, 158, 11, 0.2), 0 4px 18px rgba(245, 158, 11, 0.25); }
-  50%       { box-shadow: 0 0 25px rgba(245, 158, 11, 0.55), 0 4px 18px rgba(245, 158, 11, 0.25); }
+@keyframes glow-pulse-outlined-blue {
+  0%, 100% { box-shadow: 0 0 8px rgba(24, 73, 201, 0.25), 0 4px 16px rgba(24, 73, 201, 0.20); border-color: rgba(24, 73, 201, 0.70); }
+  50%       { box-shadow: 0 0 22px rgba(24, 73, 201, 0.55), 0 4px 16px rgba(24, 73, 201, 0.30); border-color: rgba(24, 73, 201, 1); }
 }
 
 .heroBtnPulseAmber {
-  animation: glow-pulse-amber 2.5s infinite ease-in-out !important;
+  animation: glow-pulse-outlined-blue 2.5s infinite ease-in-out !important;
   font-size: 16px !important;
   padding: 0 26px !important;
   letter-spacing: 0.01em;
@@ -334,9 +339,9 @@
 }
 
 .heroBtnPulseAmber:hover {
-  background: #f59e0b !important;
+  background: var(--primary) !important;
   color: white !important;
-  border-color: #f59e0b !important;
+  border-color: var(--primary) !important;
 }
 
 /* Bottom row: Watch Video + slide dots */
