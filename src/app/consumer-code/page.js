@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import content from './content.json';
+import ComplaintForm from './ComplaintForm';
 
 export const metadata = {
   title: "Consumer Code of Practice | Ratel Plus Nigeria Limited",
@@ -103,6 +104,9 @@ export default function ConsumerCode() {
                     </li>
                   ))}
                 </ul>
+                <h3 id="complaint-form" style={{ fontSize: '18px', color: 'var(--text-main)', margin: '28px 0 6px', fontWeight: '700', scrollMarginTop: '100px' }}>Send a complaint online</h3>
+                <p style={pStyle}>Fill in this form and we will give you a reference number straight away.</p>
+                <ComplaintForm />
               </div>
 
               {/* The Code */}
