@@ -91,6 +91,7 @@ export default function Footer() {
               <li className={styles.linkItem}><Link href="/aboutus">{t('Fibre to the Home (FTTH)')}</Link></li>
               <li className={styles.linkItem}><Link href="/reg-options">{t('LTE Services')}</Link></li>
               <li className={styles.linkItem}><Link href="/privacy-policy">{t('Privacy Policy')}</Link></li>
+              <li className={styles.linkItem}><Link href="/consumer-code">{t('Consumer Code of Practice')}</Link></li>
             </ul>
           </div>
 

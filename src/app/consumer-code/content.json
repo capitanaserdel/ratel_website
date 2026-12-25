@@ -1,0 +1,403 @@
+{
+  "title": "Individual Consumer Code of Practice (ICCP)",
+  "subtitle": "Compliant with the Nigerian Communications Commission Consumer Code of Practice Regulations, 2007",
+  "approved": "Approved by Aminu Lawan Abdullahi, Chief Executive Officer, Ratel Plus Nigeria Limited, on 2 July 2026.",
+  "intro": [
+    "Ratel Plus Nigeria Limited (hereinafter referred to as “the Company”) has developed this Individual Consumer Code of Practice (ICCP) in accordance with the applicable guidelines and regulatory requirements of the Nigerian Communications Commission (NCC).",
+    "This Code sets out the standards and procedures governing the Company’s relationship with its consumers and applies to the telecommunications services provided under its Regional Unified Access Service License (UASL).",
+    "The Company is committed to ensuring transparency, fairness, quality service delivery and effective consumer protection in all its operations."
+  ],
+  "contact": {
+    "phones": ["02064700000", "02064700001", "02064700002"],
+    "email": "info@ratelplus.net",
+    "address": "Plots 375 and 373, 9th Avenue, Zawachiki Layout, Behind 1000 Housing Estate, off Dorayi-Fanshekara Road, Kano State",
+    "timeline": [
+      ["Within 24 hours", "We acknowledge your complaint and give you a reference number"],
+      ["Within 7 working days", "We investigate and tell you the outcome"],
+      ["Within 14 working days", "Final resolution by our Compliance Officer if it is still open"],
+      ["After that", "You may escalate to the NCC: 622 (toll-free) or consumerportal.ncc.gov.ng"]
+    ]
+  },
+  "sections": [
+    {
+      "id": "information", "num": "1", "title": "Provision of Information to Consumers",
+      "subs": [
+        { "h": "a. Description of Services", "blocks": [
+          { "p": "Ratel Plus Nigeria Limited shall provide clear, accurate and up-to-date descriptions of the telecommunications services it offers to consumers before and throughout the service relationship." },
+          { "p": "Such information shall include:" },
+          { "ul": [
+            "Types of services offered, including FTTH, LTE, internet broadband and VoIP services, where applicable.",
+            "Available internet speeds and service performance standards.",
+            "Technical limitations and geographical coverage areas.",
+            "Required equipment and installation requirements.",
+            "Subscription plans, pricing and applicable charges.",
+            "Fair Usage Policy (FUP), including applicable data limits, traffic management practices and any restrictions that may affect internet speed or service access.",
+            "Applicable service conditions and limitations."
+          ] },
+          { "p": "All service descriptions shall be published on the Company's website ({SITE}) and made available to consumers upon request in clear and accessible language." }
+        ] },
+        { "h": "b. Service Contracts", "blocks": [
+          { "p": "All services shall be governed by a written Service Agreement, executed before service commencement. The Service Agreement shall clearly state:" },
+          { "ul": [
+            "Full name and registered address of the Company.",
+            "Full name and contact details of the consumer.",
+            "Detailed description of the services being subscribed to.",
+            "Duration of the contract (fixed term or open-ended).",
+            "Charges, billing terms and payment methods.",
+            "Renewal and automatic renewal provisions.",
+            "Early termination conditions and associated fees.",
+            "Consumer obligations and acceptable use policy.",
+            "Complaint handling procedures and escalation channels.",
+            "Dispute resolution process, including NCC escalation rights.",
+            "Provisions for service modification or suspension."
+          ] },
+          { "p": "All contracts shall be written in clear, plain and non-technical language. Consumers shall receive a signed copy of their Service Agreement before service activation. Electronic contracts shall be equally valid when accompanied by verifiable consumer consent." }
+        ] },
+        { "h": "c. Pricing Information", "blocks": [
+          { "p": "Consumers shall be provided with complete and transparent pricing information before service activation. Pricing information shall include:" },
+          { "ul": [
+            "Complete tariff structure for all subscribed services.",
+            "All applicable taxes, levies and regulatory surcharges.",
+            "Installation and/or activation charges (one-off or recurring).",
+            "Monthly or periodic recurring charges.",
+            "Usage-based charges (per-minute, per-MB, per-GB rates, where applicable).",
+            "Penalties or administrative fees for late payment, early termination or breach of terms.",
+            "Charges for optional features or add-on services.",
+            "Promotional pricing, duration of promotions and post-promotion standard rates."
+          ] },
+          { "p": "Pricing information shall be transparent, consistent and available on the Company's website, in all marketing materials and in Service Agreements. Any change in pricing shall be communicated to consumers with a minimum of 30 days' advance notice." }
+        ] },
+        { "h": "d. Contract Terms and Termination", "blocks": [
+          { "p": "All contracts relating to the provision of the Company's services shall incorporate standard clauses relating to:" },
+          { "ul": [
+            "Commencement date.",
+            "Minimum contract term, where applicable.",
+            "Manner and consequences of premature termination.",
+            "Calculation basis for any applicable termination penalty.",
+            "Circumstances under which early termination may be permitted.",
+            "Renewal terms.",
+            "Installation, connection and decommissioning terms.",
+            "Refund policies."
+          ] },
+          { "p": "Furthermore, all terms and conditions of a contract regarding the provision of any of the Company's services shall be clearly stated in the contract or agreement in clear and plain language." }
+        ] },
+        { "h": "e. Product Warranties and Maintenance", "blocks": [
+          { "p": "Where the Company supplies equipment (e.g., routers, SIM cards, modems, handsets) to consumers:" },
+          { "ul": [
+            "The warranty period for each item shall be clearly disclosed in writing at the time of supply.",
+            "Responsibilities of the Company and the consumer for maintenance and care of equipment shall be defined.",
+            "The process and timeline for repair or replacement of faulty equipment shall be stated.",
+            "The Company's obligation to repair or replace defective equipment within the warranty period shall be confirmed.",
+            "Consequences of damage caused by consumer misuse and the associated costs shall be communicated.",
+            "Equipment ownership terms, whether on loan, lease or outright sale, shall be explicitly stated."
+          ] }
+        ] },
+        { "h": "f. Fault Repairs and Service Interruption", "blocks": [
+          { "ul": [
+            "Fault reporting is available 24 hours a day, 7 days a week via telephone (02064700000, 02064700001, 02064700002) and email (info@ratelplus.net).",
+            "All fault reports shall be acknowledged within 2 hours of receipt.",
+            "Resolution target for reported faults: within 24 hours for standard faults, subject to the nature and complexity of the fault.",
+            "Where a fault cannot be resolved within 24 hours, the consumer shall be informed of the revised estimated resolution time.",
+            "Minimum 48 hours' advance notice shall be provided for any planned maintenance that will interrupt services.",
+            "Major unplanned outages shall be formally communicated to affected consumers within 1 hour of detection via SMS, email or website notice.",
+            "Consumers are entitled to request a service credit for extended outages in accordance with the Company's SLA terms."
+          ] }
+        ] },
+        { "h": "g. Subscription of Service", "blocks": [
+          { "p": "Subscription to any service offered by Ratel Plus Nigeria Limited shall occur upon:" },
+          { "ul": [
+            "Execution of a written Service Agreement by both parties.",
+            "Consumer's acceptance of agreed terms, pricing and service scope.",
+            "Verification of the consumer's identity and contact information.",
+            "Payment of any applicable activation or setup fees (where applicable)."
+          ] },
+          { "p": "Service activation shall only proceed after all subscription requirements are fulfilled. Verbal agreements shall not constitute a binding subscription. The Company shall provide the consumer with a welcome communication confirming service activation, account details and key support contacts." }
+        ] }
+      ]
+    },
+    {
+      "id": "advertising", "num": "2", "title": "Advertising and Representation of Service",
+      "subs": [
+        { "h": "a. Availability of Services", "blocks": [
+          { "ul": [
+            "Target network availability: 99.95% uptime, measured on a monthly basis.",
+            "Service availability targets shall be stated in all Service Level Agreements (SLAs).",
+            "Force majeure limitations (e.g., natural disasters, government actions, third-party network failures) shall be clearly disclosed in contracts.",
+            "Coverage limitations shall be stated prior to contract execution and confirmed in writing.",
+            "Where coverage maps are provided, they are indicative only and do not constitute a guarantee of service at a specific location.",
+            "The Company shall not advertise services in geographic areas where it has no reasonable basis to believe coverage can be provided."
+          ] }
+        ] },
+        { "h": "b. Advertising of Packaged Services", "blocks": [
+          { "p": "All advertising and promotional materials produced by Ratel Plus Nigeria Limited shall:" },
+          { "ul": [
+            "Be truthful, accurate and not misleading in any respect.",
+            "Clearly state all components of bundled or packaged services.",
+            "Disclose all material terms, conditions and limitations applicable to the advertised offer.",
+            "Avoid false, exaggerated or unverifiable performance claims.",
+            "Clearly distinguish between promotional pricing and standard pricing.",
+            "State the duration of any promotional offer.",
+            "Not use fine print to obscure material terms. All key terms shall be presented prominently.",
+            "Comply with all applicable NCC advertising guidelines and the Consumer Code of Practice Regulations 2007."
+          ] }
+        ] },
+        { "h": "c. Internet Connections", "blocks": [
+          { "p": "For all internet (ISP/LTE) services offered, the following information shall be clearly communicated to consumers before and during the service relationship:" },
+          { "ul": [
+            "Advertised download and upload speed ranges (minimum, typical and maximum).",
+            "Factors that may affect actual internet speed (network congestion, consumer equipment, distance from base station, number of concurrent users).",
+            "Fair usage policy (FUP): where applicable, the data threshold beyond which speeds may be throttled shall be clearly stated.",
+            "Traffic management practices and their impact on consumer experience.",
+            "Equipment requirements and minimum device specifications for optimal performance.",
+            "Latency and reliability characteristics relevant to the consumer's intended use (e.g., VoIP, video streaming, gaming)."
+          ] }
+        ] },
+        { "h": "d. Disclaimer", "blocks": [
+          { "ul": [
+            "All promotional materials, advertisements and service descriptions shall contain appropriate and clear disclaimers where necessary to prevent consumer misinterpretation.",
+            "Disclaimers shall be presented in a font size and format that is reasonably noticeable and legible, not in print that is disproportionately smaller than surrounding text.",
+            "Speed claims in advertising shall be based on actual measured performance data.",
+            "The Company shall not make claims about competitor services that are misleading or unverifiable.",
+            "All terms and conditions referenced in advertising shall be made available in full and free of charge to any consumer who requests them."
+          ] }
+        ] },
+        { "h": "e. Telemarketing", "blocks": [
+          { "ul": [
+            "All telemarketing activities shall comply with applicable NCC regulations and consumer protection laws.",
+            "Consumers shall have the right to opt out of telemarketing communications at any time.",
+            "The Company shall maintain a Do-Not-Contact register and honour all opt-out requests within 24 hours.",
+            "Telemarketing agents shall identify themselves and the Company at the commencement of every call.",
+            "Consumer consent shall be obtained and recorded before enrolling any consumer in a service as a result of a telemarketing call.",
+            "Unsolicited commercial electronic messages (SMS, email) shall comply with applicable anti-spam provisions.",
+            "All telemarketing scripts and materials shall be reviewed and approved by management before use."
+          ] }
+        ] }
+      ]
+    },
+    {
+      "id": "billing", "num": "3", "title": "Consumer Billing, Charging, Collation and Credit Practices",
+      "subs": [
+        { "h": "a. Billing Information", "blocks": [
+          { "p": "All bills issued by Ratel Plus Nigeria Limited shall include the following information:" },
+          { "ul": [
+            "Consumer's full name and account number.",
+            "Billing period covered by the bill.",
+            "Itemized breakdown of all charges for the billing period.",
+            "Total amount payable, including all taxes and levies.",
+            "Payment due date.",
+            "Applicable late payment charges (if any) and when they apply.",
+            "Customer support contact details (telephone and email).",
+            "Payment channels available to the consumer.",
+            "Reference number for the bill to facilitate dispute tracking."
+          ] }
+        ] },
+        { "h": "b. Itemization of Charges", "blocks": [
+          { "p": "Consumers shall receive itemized billing by default for all usage-based services. Consumers may also request detailed Call Data Records (CDRs) at any time, which shall include:" },
+          { "ul": [
+            "Date and time of each call, session or transaction.",
+            "Destination (national, international or network classification).",
+            "Duration of each call or data session.",
+            "Rate applied per minute, per MB or per unit.",
+            "Total cost of each individual call or session.",
+            "Running account balance (for prepaid services)."
+          ] },
+          { "p": "CDR requests shall be fulfilled within 5 business days at no charge. CDRs are retained for a minimum of twenty-four (24) months in accordance with regulatory requirements." }
+        ] },
+        { "h": "c. Timing for Issuance of Bill", "blocks": [
+          { "ul": [
+            "Ratel Plus Nigeria Limited shall issue bills and include all charges incurred within the specified billing period within 10 days of the closure of each billing period.",
+            "Exceptions may occur whereby all charges are not included on the invoice as a result of separate agreement between parties, or any other reason."
+          ] }
+        ] },
+        { "h": "d. Receipts and Consumer Payment Advice", "blocks": [
+          { "ul": [
+            "Official receipts shall be issued for all payments made to the Company.",
+            "Electronic payment confirmations shall be sent immediately upon successful online or bank transfer payments.",
+            "All accepted payment channels shall be clearly communicated to consumers (bank transfer, online portal, mobile payment, etc.).",
+            "Receipts shall state the amount paid, date of payment, payment method and the account or billing reference the payment is allocated to.",
+            "Where a payment is made but not immediately reflected on the account, the consumer shall be provided with a reference number and the issue shall be resolved within 24 hours."
+          ] }
+        ] },
+        { "h": "e. Billing Frequency", "blocks": [
+          { "ul": [
+            "Consumers shall be provided with sufficient advance written notification of any proposed changes to the billing period. The notification shall be deemed sufficient where it provides a minimum notice period of twice the usual billing period, and not less than 60 days."
+          ] }
+        ] },
+        { "h": "f. Non-Payment of Bills", "blocks": [
+          { "ul": [
+            "A reminder notice shall be issued to the consumer within 3 days of the payment due date for overdue accounts.",
+            "A minimum 4-day grace period shall be provided from the date of the reminder notice before any service suspension action is taken.",
+            "Suspension of service shall not be applied without prior written notice to the consumer.",
+            "Clear reconnection terms, fees (if any) and the process for restoring service upon payment shall be communicated to the consumer before or at the time of suspension.",
+            "The Company shall not disconnect a consumer's service without completing the full reminder and notice process.",
+            "Disputed charges shall not form the basis for service suspension during the period of investigation (see Section 6(f))."
+          ] }
+        ] },
+        { "h": "g. Prepaid Services", "blocks": [
+          { "p": "Where prepaid services are offered, consumers shall be clearly informed of:" },
+          { "ul": [
+            "Validity period of each prepaid credit or bundle, from the date of activation.",
+            "How usage deductions are calculated and applied (per call, per MB, per day, etc.).",
+            "Expiry terms: whether unused credit expires and, if so, when.",
+            "Recharge procedures, available recharge channels and minimum recharge amounts.",
+            "Notification to the consumer when prepaid credit falls below a defined threshold.",
+            "Any grace period available after expiry during which the consumer can receive incoming calls or messages.",
+            "Rollover terms, where applicable."
+          ] }
+        ] }
+      ]
+    },
+    {
+      "id": "obligations", "num": "4", "title": "Consumer Obligations",
+      "subs": [
+        { "h": "", "blocks": [
+          { "p": "In order to maintain a proper service relationship, all consumers of Ratel Plus Nigeria Limited's services are expected to:" },
+          { "ul": [
+            "Provide accurate, complete and up-to-date registration and contact information at the time of subscription and notify the Company promptly of any changes.",
+            "Comply with all applicable service terms and conditions as set out in the Service Agreement.",
+            "Fulfil all payment obligations by the stated due dates.",
+            "Avoid any misuse of the Company's network services, including but not limited to: fraudulent use, illegal call generation, SIM box fraud, toll bypass, or any activity that contravenes applicable laws and NCC regulations.",
+            "Report service faults, network issues or suspected fraudulent activity promptly to the Company through designated channels.",
+            "Safeguard and maintain in good condition any equipment supplied by the Company, and not tamper with, modify or permit unauthorised persons to access or service such equipment.",
+            "Not resell, sub-lease or transfer Company-provided services to third parties without written consent from the Company.",
+            "Cooperate with the Company in any investigation into suspected misuse or fraudulent activity on the consumer's account.",
+            "Ensure that the Company's services are not used for any illegal, offensive or harmful purpose."
+          ] },
+          { "p": "Failure to comply with consumer obligations may result in service suspension, termination or legal action where applicable, following the procedures set out in this Code." }
+        ] }
+      ]
+    },
+    {
+      "id": "data", "num": "5", "title": "Protection of Consumer Information",
+      "subs": [
+        { "h": "a. Data Gathering", "blocks": [
+          { "ul": [
+            "Consumer personal data shall be collected lawfully, fairly and only for legitimate and specified purposes including: service provision, billing, customer support, regulatory compliance and fraud prevention.",
+            "Consumers shall be informed of the types of data collected, the purpose of collection and their rights regarding their data at the time of subscription.",
+            "Only data that is necessary for the specified purpose shall be collected. Data minimisation is a guiding principle.",
+            "Consumer consent shall be sought for any data collection beyond what is strictly necessary for service delivery.",
+            "Data collection practices shall comply with the Nigeria Data Protection Act (NDPA) and all applicable NCC regulations."
+          ] }
+        ] },
+        { "h": "b. Data Storage", "blocks": [
+          { "ul": [
+            "Consumer data shall be stored securely using industry-standard encryption and access controls.",
+            "Access to consumer data shall be restricted to authorised personnel only, on a need-to-know basis.",
+            "Consumer data shall be retained for a minimum of twenty-four (24) months in compliance with regulatory requirements, or longer where required by law.",
+            "The Company shall maintain appropriate technical and organisational security measures to prevent unauthorised access, disclosure, alteration or destruction of consumer data.",
+            "Physical records containing consumer data shall be stored securely and disposed of in a manner that protects consumer privacy.",
+            "The Company shall maintain a data breach response plan and notify affected consumers and the relevant authority (NCC / NDPC) within 72 hours of discovering a data breach that poses a risk to consumers."
+          ] }
+        ] },
+        { "h": "c. Data Sharing", "blocks": [
+          { "p": "Consumer personal data shall not be shared with, sold to or disclosed to third parties except in the following circumstances:" },
+          { "ul": [
+            "With the explicit prior consent of the consumer.",
+            "Where required for the purpose of service delivery (e.g., sharing with interconnected operators for call completion).",
+            "For regulatory compliance: sharing with the NCC, EFCC or other lawfully mandated authorities.",
+            "Where required by a court order, statutory obligation or applicable law.",
+            "With contracted third-party service providers acting on the Company's behalf, subject to binding data processing agreements and equivalent data protection obligations."
+          ] },
+          { "p": "The Company shall not use consumer data for any commercial purpose beyond the scope of the subscribed service without explicit consumer consent. Consumers have the right to request access to, correction of or deletion of their personal data, subject to applicable regulatory retention requirements." }
+        ] }
+      ]
+    },
+    {
+      "id": "complaints", "num": "6", "title": "Complaint Handling",
+      "subs": [
+        { "h": "a. Information to Consumers", "blocks": [
+          { "p": "Ratel Plus Nigeria Limited shall ensure that its complaints procedure is accessible in various media and formats, or as directly specified by the NCC from time to time. Information on the complaints procedure shall include:" },
+          { "ul": [
+            "The consumer's right to lodge a complaint.",
+            "The mode of lodging a complaint with the Company.",
+            "The documents required to lodge a valid complaint.",
+            "The means to enquire on the status of a complaint.",
+            "The procedure must be expressed in clear language, and the consumer must be able to identify how to lodge a complaint either physically or via dedicated online platforms.",
+            "Consumer complaints shall be duly recorded and processed in accordance with identified practices and procedures."
+          ] }
+        ] },
+        { "h": "b. Special Needs", "blocks": [
+          { "ul": [
+            "Adequate provisions shall be made by Ratel Plus Nigeria Limited to ensure that people with special needs are able to access the complaint handling processes.",
+            "Ratel Plus Nigeria Limited shall use its best endeavours to provide reasonable assistance to consumers who may request assistance with lodging complaints."
+          ] }
+        ] },
+        { "h": "c. Complaint Processes", "blocks": [
+          { "p": "All complaints shall be handled through the following structured process:" },
+          { "table": {
+            "head": ["Step", "Action", "Channel", "Timeframe"],
+            "rows": [
+              ["1", "Consumer lodges complaint", "Email: info@ratelplus.net. Phone: 02064700000 / 02064700001 / 02064700002. Website portal. Office: Plots 375 and 373, 9th Avenue, Zawachiki Layout, Behind 1000 Housing Estate, off Dorayi-Fanshekara Road, Kano State", "Any time (24/7 for phone)"],
+              ["2", "Acknowledgment issued to consumer with a unique complaint reference number", "Email or SMS confirmation", "Within 24 hours"],
+              ["3", "Complaint investigated and resolution communicated to consumer", "Email / Phone / Written correspondence", "Within 7 working days"],
+              ["4", "If unresolved within 7 working days, escalation to the Compliance Officer", "Internal escalation", "Day 8 if unresolved"],
+              ["5", "Compliance Officer reviews, engages relevant team and provides final resolution", "Direct contact with consumer", "Within 14 working days of original complaint"],
+              ["6", "If still unresolved, consumer informed of right to escalate to NCC", "Written notice to consumer", "Upon conclusion of internal process"]
+            ]
+          } },
+          { "ul": [
+            "All complaints shall be assigned a unique reference number that the consumer can use to track their complaint.",
+            "Consumers shall be kept updated on the progress of their complaint throughout the resolution process.",
+            "The Company shall not close a complaint without notifying the consumer of the outcome and confirming their satisfaction or right to further escalation."
+          ] }
+        ] },
+        { "h": "d. Charges", "blocks": [
+          { "ul": [
+            "No fee shall be charged to any consumer for the purpose of lodging a complaint with the Company.",
+            "No fee shall be charged for complaint follow-up, escalation or access to complaint-related records.",
+            "The Company shall not impose any penalty, restriction or disadvantage on a consumer for exercising their right to complain. However, any complaint that requires the retrieval of records older than twenty-four (24) months shall attract charges, which the consumer must be informed of and agree to."
+          ] }
+        ] },
+        { "h": "e. Further Recourse", "blocks": [
+          { "ul": [
+            "Consumers whose complaints remain unresolved after the Company's internal complaint process has been exhausted shall be informed in writing of their right to escalate to the Nigerian Communications Commission (NCC).",
+            "NCC contact details shall be provided to the consumer at the point of informing them of the unresolved status.",
+            "NCC Contact: Nigerian Communications Commission, Plot 423 Aguiyi Ironsi Street, Maitama, Abuja. consumerportal.ncc.gov.ng. 622 (toll-free).",
+            "The Company shall cooperate fully with any NCC investigation or mediation arising from consumer complaints.",
+            "Consumers also retain the right to pursue redress through the Federal Competition and Consumer Protection Commission (FCCPC) or courts of competent jurisdiction."
+          ] }
+        ] },
+        { "h": "f. Action on Disputed Charges", "blocks": [
+          { "ul": [
+            "Upon receipt of a written or verbal dispute of charges, the Company shall initiate an investigation immediately and no later than the next business day.",
+            "Disputed amounts shall be placed on hold. The Company shall not disconnect or suspend service solely due to amounts that are under formal dispute during the period of investigation.",
+            "Undisputed portions of any bill shall remain due and payable by the consumer during the investigation period.",
+            "The investigation shall be concluded and the consumer notified of the outcome within 7 working days.",
+            "Where the dispute is upheld, the Company shall issue a credit or refund within 5 business days.",
+            "Where the dispute is not upheld, a full explanation of the finding shall be provided to the consumer in writing, along with information on further escalation options."
+          ] }
+        ] },
+        { "h": "g. Data Collection and Analysis of Complaints and Outcome", "blocks": [
+          { "p": "The Company shall maintain a comprehensive complaints management system to enable continuous service improvement:" },
+          { "ul": [
+            "A complaint register shall be maintained recording all complaints received, regardless of channel.",
+            "Complaints shall be categorised by type (e.g., billing, service quality, network, data privacy, staff conduct).",
+            "Resolution timelines shall be tracked against the targets set in this Code.",
+            "Quarterly trend analysis shall be conducted to identify recurring complaint patterns and root causes.",
+            "Findings from trend analysis shall be reported to senior management and used to drive service improvements.",
+            "An annual complaints performance report shall be produced and made available to the NCC upon request."
+          ] }
+        ] },
+        { "h": "h. Changes to Complaint Handling Processes", "blocks": [
+          { "p": "Any changes to the Company's complaint handling processes shall be subject to the following:" },
+          { "ul": [
+            "All proposed changes shall be reviewed and approved by senior management before implementation.",
+            "Changes shall be published on the Company's website ({SITE}) with reasonable advance notice.",
+            "Affected consumers shall be notified of material changes via their registered communication channel.",
+            "Changes shall not reduce consumer rights below the minimum standards set by the NCC Consumer Code of Practice Regulations 2007.",
+            "Major changes to complaint handling processes shall be communicated to the NCC as required."
+          ] }
+        ] },
+        { "h": "i. Retention of Records", "blocks": [
+          { "ul": [
+            "Complaint records, including all communications, investigation findings and outcomes, shall be retained for a minimum of twenty-four (24) months from the date of resolution.",
+            "Billing records and CDRs shall be retained for a minimum of twenty-four (24) months in accordance with NCC regulations.",
+            "Service contracts and amendments shall be retained for a minimum of twenty-four (24) months from the date of contract termination or expiry.",
+            "Data shall be stored securely and made available to the NCC or other lawfully mandated authorities upon request.",
+            "Upon expiry of retention periods, records shall be securely and irreversibly destroyed in accordance with the Company's data disposal policy."
+          ] }
+        ] }
+      ]
+    }
+  ]
+}
