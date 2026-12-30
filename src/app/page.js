@@ -1,5 +1,6 @@
 'use client';
 
+import { lteEnabled, lteCheckout } from '@/lib/lteRecharge.mjs';
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/context/LanguageContext';
@@ -299,7 +300,7 @@ export default function Home() {
               </Link>
               <Link href="/airtime" id="hero-airtime-btn" className={`${styles.heroAirtimeBtn} ${styles.heroBtnPulseGreen}`}>
                 <i className="bi bi-wallet2"></i>
-                {t('Buy Airtime Btn')}
+                {t(lteEnabled ? 'Buy Airtime & Data' : 'Buy Airtime Btn')}
               </Link>
             </div>
 
@@ -407,7 +408,7 @@ export default function Home() {
 
                 {/* Recharge Now button */}
                 <Link
-                  href={`/airtime?phone=${rechargePhone}&amount=${rechargeAmt}&operator=${rechargeOperator}`}
+                  href={lteCheckout(rechargePhone, rechargeAmt) || `/airtime?phone=${encodeURIComponent(rechargePhone)}&amount=${rechargeAmt}&operator=${rechargeOperator}`}
                   className={styles.calcSubmitBtn}
                   id="hero-recharge-btn"
                 >

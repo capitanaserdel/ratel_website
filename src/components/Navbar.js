@@ -1,5 +1,6 @@
 'use client';
 
+import { lteEnabled } from '@/lib/lteRecharge.mjs';
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -153,7 +154,7 @@ export default function Navbar() {
               <i className={`bi ${theme === 'light' ? 'bi-moon-stars-fill' : 'bi-sun-fill'}`} style={{ transition: 'transform 0.5s ease' }}></i>
             </button>
             <Link href="/airtime" className={styles.btnAirtime}>
-              {t('Buy Airtime')}
+              {t(lteEnabled ? 'Buy Airtime & Data' : 'Buy Airtime')}
             </Link>
             <Link href="/reg-options" className={styles.btnRegister}>
               {t('Register Now')}
@@ -271,7 +272,7 @@ export default function Navbar() {
             <span>{theme === 'light' ? 'Dark Mode' : 'Light Mode'}</span>
           </button>
           <Link href="/airtime" className={styles.btnAirtime}>
-            {t('Buy Airtime')}
+            {t(lteEnabled ? 'Buy Airtime & Data' : 'Buy Airtime')}
           </Link>
           <Link href="/reg-options" className={styles.btnRegister}>
             {t('Register Now')}

@@ -1,5 +1,6 @@
 'use client';
 
+import { lteEnabled, lteCheckout, localNumber } from '@/lib/lteRecharge.mjs';
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/context/LanguageContext';
@@ -127,6 +128,13 @@ export default function BuyAirtime() {
       const queryStatus = params.get('status');
       const queryReference = params.get('reference');
 
+      // Always finish a VOS payment return on this page.
+      const lte = lteCheckout(queryPhone, queryAmount);
+      if (lte && !queryStatus && !queryReference) {
+        window.location.replace(lte);
+        return;
+      }
+
       // Returning from OPay's hosted checkout (status=success) does NOT mean the
       // airtime was actually credited yet - that happens async via OPay's webhook.
       // Confirm against the backend before showing a success message.
@@ -237,7 +245,8 @@ export default function BuyAirtime() {
 
   // ─── Input Handling ───────────────────────────────────────────────────────
   const handleInputChange = (e) => {
-    const { name, value } = e.target;
+    const { name } = e.target;
+    const value = name === 'ratelnumber' ? localNumber(e.target.value) : e.target.value;
 
     // Reject non-numeric input for amount and phone
     if ((name === 'amount' || name === 'ratelnumber') && value !== '' && !/^\d+$/.test(value)) {
@@ -248,7 +257,7 @@ export default function BuyAirtime() {
 
     // Real-time validation
     if (name === 'ratelnumber') {
-      if (value.length === 11 && !validateRatelNumber(value)) {
+      if (value.length === 11 && !lteCheckout(value) && !validateRatelNumber(value)) {
         setErrors(prev => ({
           ...prev,
           ratelnumber: 'Invalid prefix! Must start with: 0206470 or 0209701-0209710'
@@ -271,6 +280,11 @@ export default function BuyAirtime() {
   // ─── Form Submission & Validation ─────────────────────────────────────────
   const handleSubmit = (e) => {
     e.preventDefault();
+    const lte = lteCheckout(finalPhone, formData.amount);
+    if (lte) {
+      window.location.assign(lte);
+      return;
+    }
     const activeErrors = {};
 
     const amt = parseInt(formData.amount, 10);
@@ -326,6 +340,11 @@ export default function BuyAirtime() {
 
     // Determine final billing details
     const finalPhone = rechargeType === 'self' && savedUser ? savedUser.ratelnumber : formData.ratelnumber;
+    if (!validateRatelNumber(localNumber(finalPhone))) {
+      setProcessingGateway(null);
+      setShowCheckout(false);
+      return;
+    }
     const finalEmail = rechargeType === 'self' && savedUser ? savedUser.email : formData.email;
     const finalFname = rechargeType === 'self' && savedUser ? savedUser.fname : formData.fname;
     const finalLname = rechargeType === 'self' && savedUser ? savedUser.lname : formData.sname;
@@ -406,6 +425,11 @@ export default function BuyAirtime() {
     setPaidAmount(parseInt(formData.amount, 10) || 0);
 
     const finalPhone = rechargeType === 'self' && savedUser ? savedUser.ratelnumber : formData.ratelnumber;
+    if (!validateRatelNumber(localNumber(finalPhone))) {
+      setProcessingGateway(null);
+      setShowCheckout(false);
+      return;
+    }
     const finalEmail = rechargeType === 'self' && savedUser ? savedUser.email : formData.email;
     const finalFname = rechargeType === 'self' && savedUser ? savedUser.fname : formData.fname;
     const finalLname = rechargeType === 'self' && savedUser ? savedUser.lname : formData.sname;
@@ -612,7 +636,7 @@ export default function BuyAirtime() {
                   {t('Instant Recharge')}
                 </h3>
                 <p style={{ fontSize: '13.5px', color: 'var(--text-muted)', lineHeight: '1.6' }}>
-                  {t('Recharge your Ratel VoIP line instantly. Transactions connect directly to local secure payment networks.')}
+                  {t(lteEnabled ? 'Enter your number for LTE airtime and data or a VoIP recharge.' : 'Recharge your Ratel VoIP line instantly. Transactions connect directly to local secure payment networks.')}
                 </p>
               </div>
 
@@ -651,7 +675,7 @@ export default function BuyAirtime() {
                   {t('Approved prefixes:')}
                 </h4>
                 <p style={{ fontSize: '11px', margin: 0, fontFamily: 'monospace', color: 'var(--primary)', fontWeight: '600', overflowWrap: 'break-word', wordBreak: 'break-all' }}>
-                  0206470, 0209701, 0209702, 0209703, 0209704, 0209705, 0209706, 0209707, 0209708, 0209709, 0209710
+                  {lteEnabled && '0206473 (LTE), '}0206470, 0209701, 0209702, 0209703, 0209704, 0209705, 0209706, 0209707, 0209708, 0209709, 0209710
                 </p>
               </div>
             </div>
@@ -759,7 +783,31 @@ export default function BuyAirtime() {
                   </div>
                 ) : null}
 
-                {/* Amount input always visible */}
+                {rechargeType === 'others' && (
+                    <div style={{ marginBottom: '20px' }}>
+                      <label className="formLabel" style={{ fontSize: '12px', fontWeight: '700', color: 'var(--text-main)', display: 'block', marginBottom: '6px' }}>{t('Ratel Line Number *')}</label>
+                      <input
+                        type="tel"
+                        name="ratelnumber"
+                        value={formData.ratelnumber}
+                        onChange={handleInputChange}
+                        placeholder={t("Enter your Ratel number")}
+                        maxLength={19}
+                        className="form-input"
+                        required
+                      />
+                      {errors.ratelnumber && <span style={{ fontSize: '11px', color: '#ef4444', marginTop: '4px', display: 'block' }}>{t(errors.ratelnumber)}</span>}
+                    </div>
+                )}
+                {lteCheckout(finalPhone, formData.amount) ? (
+                  <div>
+                    <p style={{ marginBottom: '16px' }}>{t('Ratel LTE detected. Choose airtime or a data bundle on RatelPay.')}</p>
+                    <button type="submit" className="btn-primary" style={{ width: '100%' }}>
+                      {t('Continue to RatelPay')}
+                    </button>
+                  </div>
+                ) : (
+                <>
                 <div style={{ marginBottom: '20px' }}>
                   <label className="formLabel" style={{ fontSize: '12px', fontWeight: '700', color: 'var(--text-main)', display: 'block', marginBottom: '6px' }}>
                     {t('Amount (₦) *')}
@@ -799,20 +847,7 @@ export default function BuyAirtime() {
                       {errors.email && <span style={{ fontSize: '11px', color: '#ef4444', marginTop: '4px', display: 'block' }}>{t(errors.email)}</span>}
                     </div>
 
-                    <div style={{ marginBottom: '20px' }}>
-                      <label className="formLabel" style={{ fontSize: '12px', fontWeight: '700', color: 'var(--text-main)', display: 'block', marginBottom: '6px' }}>{t('Ratel Line Number *')}</label>
-                      <input 
-                        type="text" 
-                        name="ratelnumber" 
-                        value={formData.ratelnumber}
-                        onChange={handleInputChange}
-                        placeholder={t("11-digit number (starts with 0206470, 0209701...)")}
-                        maxLength={11}
-                        className="form-input" 
-                        required 
-                      />
-                      {errors.ratelnumber && <span style={{ fontSize: '11px', color: '#ef4444', marginTop: '4px', display: 'block' }}>{t(errors.ratelnumber)}</span>}
-                    </div>
+
 
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '30px' }}>
                       <input 
@@ -834,6 +869,8 @@ export default function BuyAirtime() {
                     {t('Proceed to Payment')} <i className="bi bi-arrow-right-short" style={{ fontSize: '18px' }} />
                   </button>
                 </div>
+                </>
+                )}
               </form>
             </div>
 
