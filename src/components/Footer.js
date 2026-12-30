@@ -1,5 +1,6 @@
 'use client';
 
+import { lteEnabled } from '@/lib/lteRecharge.mjs';
 import React from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/context/LanguageContext';
@@ -26,7 +27,7 @@ export default function Footer() {
                 {t('Register Now')} <i className="bi bi-arrow-right-short" />
               </Link>
               <Link href="/airtime" className={styles.bannerBtnSecondary}>
-                {t('Buy Airtime')}
+                {t(lteEnabled ? 'Buy Airtime & Data' : 'Buy Airtime')}
               </Link>
             </div>
           </div>
